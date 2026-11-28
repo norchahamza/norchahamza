@@ -17,10 +17,9 @@
   <a href="mailto:hamza.norcha@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail" />
   </a>
-  <a href="https://github.com/norchahamza">
-    <img src="[https://img.shields.io/badge/GitHub-Portfolio-black?logo=github](https://norchahamza.github.io/)" />
+  <a href="https://norchahamza.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0b7d78?logo=googlechrome&logoColor=white" />
   </a>
-</p>
 
 ---
 
